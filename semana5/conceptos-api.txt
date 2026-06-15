@@ -1,0 +1,4 @@
+La ruta POST /reporte recibe información enviada por el usuario en formato JSON 
+y devuelve una respuesta confirmando que el reporte fue recibido.
+Podría servir en una aplicación comunitaria para registrar reportes ciudadanos,
+alertas o solicitudes de ayuda de manera organizada.
